@@ -30,6 +30,11 @@ Example:
       -H "Content-Type: application/json" \
       -d '{"text": "P0300 random/multiple cylinder misfire detected, engine shaking at idle"}'
 
+Note: opening /predict in a browser shows {"detail":"Method Not Allowed"}
+because it only accepts POST. To test in the browser, use the interactive
+docs: https://dtc-classifier-1066418583349.us-central1.run.app/docs
+(POST /predict → Try it out → Execute).
+
 ## Notebooks (run in order in Colab)
 
 1. `01_data_and_eda_final.ipynb` — data merge, cleanup, EDA
