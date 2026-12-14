@@ -22,6 +22,14 @@ Load tested with Locust (1–50 users): median latency 370–1,200 ms,
 https://dtc-classifier-1066418583349.us-central1.run.app/health
 FastAPI + Docker on Google Cloud Run (scales to zero).
 
+POST https://dtc-classifier-1066418583349.us-central1.run.app/predict
+
+Example:
+
+    curl -X POST https://dtc-classifier-1066418583349.us-central1.run.app/predict \
+      -H "Content-Type: application/json" \
+      -d '{"text": "P0300 random/multiple cylinder misfire detected, engine shaking at idle"}'
+
 ## Notebooks (run in order in Colab)
 
 1. `01_data_and_eda_final.ipynb` — data merge, cleanup, EDA
